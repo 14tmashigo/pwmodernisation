@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "outDir": "dist",
+    "baseUrl": ".",
+    "types": ["node"],
+    "typeRoots": ["./node_modules/@types"],
+    "ignoreDeprecations": "6.0",
+    "paths": {
+       "@/*": ["src/*"],
+      "@models/*": ["src/models/*"],
+      "@env/*": ["src/env/*"],
+      "@ui/*": ["src/pages/*"],
+      "@tests/*": ["src/tests/*"],
+      "@utils/*": ["src/utils/*"],
+      "@temp/*": ["temp/*"],
+      "@types/*": ["src/types/*"],
+      "@datasets/*": ["src/datasets/*"],
+      "@fixtures/*": ["src/fixtures/*"]
+    }
+  },
+  "include": [
+    "src/**/*",
+    "temp/**/*.json",
+    "playwright.config.ts",  
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "playwright-report",
+    "test-results"
+  ]
+}
