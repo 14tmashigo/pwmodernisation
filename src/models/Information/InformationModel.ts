@@ -5,9 +5,12 @@ export interface InformationModel {
     secondName: string;
     maidenName: string;
     initials: string;
-    idNumber:number;
+    idNumber:string;
+    passportCountry: string;
     passportNumber: string;
-    taxNumber: number;
+    taxNumber: string;
+    dob: string;
     religion: string;
     hobbies: string;
+    nationality: string;
 }
