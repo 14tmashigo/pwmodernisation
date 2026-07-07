@@ -8,9 +8,6 @@ test.describe('Information Tests', () => {
        await informationPage.addNewEmployee();
     });
 
-    //  test('Verify user can edit existing employee', async ({ informationPage}) => {
-    //    await informationPage.validateDashboardPage();
-    //    await informationPage.editNewEmployee();
-    // });
+    
 
 });
